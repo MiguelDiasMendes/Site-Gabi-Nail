@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Faz o site funcionar bem no celular -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nome que aparece na aba do navegador -->
+    <title>Gabriela Gaspar | Nail Design</title>
+
+    <!-- Ícone do site -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Fonte do Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+
+    <!-- Arquivo de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         MENU DO SITE
+    ========================== -->
+    <header class="header">
+        <a href="#inicio" class="mini-logo">
+            <img src="assets/logo.png" alt="Gabriela Gaspar Nail Design">
+        </a>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#agendamento">Agendamento</a>
+        </nav>
+
+        <a href="#agendamento" class="menu-button">Agendar</a>
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             CAPA / HERO
+        ========================== -->
+        <section id="inicio" class="hero">
+            <div class="hero-background"></div>
+
+            <div class="hero-content reveal">
+                <p class="small-title">NAIL DESIGN</p>
+
+                <h1>
+                    Gabriela
+                    <span>Gaspar</span>
+                </h1>
+
+                <p class="hero-text">
+                    Beleza nos detalhes. Unhas feitas para combinar com você.
+                </p>
+
+                <a href="#agendamento" class="main-button">
+                    Quero agendar
+                </a>
+            </div>
+
+            <!-- Detalhe decorativo -->
+            <div class="hero-line"></div>
+        </section>
+
+
+        <!-- =========================
+             SOBRE
+        ========================== -->
+        <section id="sobre" class="section about-section">
+            <div class="section-title reveal">
+                <p class="small-title">SOBRE MIM</p>
+                <h2>Seu momento de cuidado</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-image reveal-right">
+                    <img src="assets/foto fundo.jpeg" alt="Foto Gabriela Gaspar">
+                </div>
+
+                <div class="about-text reveal-right">
+                    <p>
+                        Cada atendimento é pensado para deixar suas unhas do jeitinho
+                        que você imaginou, com carinho, cuidado e atenção em cada detalhe.
+                    </p>
+
+                    <p>
+                        Escolha seu estilo, seu horário e venha viver seu momento
+                        de beleza com a Gabriela Gaspar Nail Design.
+                    </p>
+
+                    <a href="#servicos" class="text-link">Conhecer serviços →</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             SERVIÇOS
+        ========================== -->
+        <section id="servicos" class="section services-section">
+            <div class="section-title reveal">
+                <p class="small-title">SERVIÇOS</p>
+                <h2>Escolha seu estilo</h2>
+            </div>
+
+            <!-- Os cards são criados pelo JavaScript -->
+            <div id="services-container" class="services-grid"></div>
+        </section>
+
+
+        <!-- =========================
+             GALERIA / CARDÁPIO DE UNHAS
+        ========================== -->
+        <section id="galeria" class="section gallery-section">
+            <div class="section-title reveal">
+                <p class="small-title">MEUS TRABALHOS</p>
+                <h2>Inspire-se</h2>
+                <p>Arraste para o lado para ver alguns estilos.</p>
+            </div>
+
+            <div class="gallery-wrapper">
+                <div id="gallery-container" class="gallery-track"></div>
+            </div>
+        </section>
+
+
+        <!-- =========================
+             AGENDAMENTO
+        ========================== -->
+        <section id="agendamento" class="section booking-section">
+
+            <div class="booking-intro reveal">
+                <p class="small-title">AGENDE SEU HORÁRIO</p>
+                <h2>Seu horário começa aqui.</h2>
+                <p>
+                    Escolha o serviço, a data e um dos horários disponíveis.
+                    Os horários são organizados de 2 em 2 horas.
+                </p>
+            </div>
+
+            <div class="booking-card reveal-right">
+
+                <!-- Formulário de agendamento -->
+                <form id="booking-form">
+
+                    <!-- Nome -->
+                    <div class="input-group">
+                        <label for="client-name">Seu nome</label>
+                        <input
+                            type="text"
+                            id="client-name"
+                            placeholder="Digite seu nome"
+                            required
+                        >
+                    </div>
+
+                    <!-- WhatsApp -->
+                    <div class="input-group">
+                        <label for="client-phone">Seu WhatsApp</label>
+                        <input
+                            type="tel"
+                            id="client-phone"
+                            placeholder="(11) 99999-9999"
+                            required
+                        >
+                    </div>
+
+                    <!-- Serviço -->
+                    <div class="input-group">
+                        <label for="service">Serviço</label>
+                        <select id="service" required>
+                            <option value="">Selecione um serviço</option>
+                        </select>
+                    </div>
+
+                    <!-- Data -->
+                    <div class="input-group">
+                        <label for="date">Escolha a data</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <!-- Horário -->
+                    <div class="input-group">
+                        <label for="time">Horário disponível</label>
+                        <select id="time" required>
+                            <option value="">Selecione a data primeiro</option>
+                        </select>
+                    </div>
+
+                    <!-- Observação -->
+                    <div class="input-group">
+                        <label for="observation">Observação (opcional)</label>
+                        <textarea
+                            id="observation"
+                            rows="3"
+                            placeholder="Ex.: quero uma francesinha..."
+                        ></textarea>
+                    </div>
+
+                    <!-- Botão -->
+                    <button type="submit" class="main-button full-button">
+                        Confirmar e enviar para o WhatsApp
+                    </button>
+
+                    <!-- Mensagem de retorno -->
+                    <p id="booking-message" class="booking-message"></p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         RODAPÉ
+    ========================== -->
+    <footer class="footer">
+        <img src="assets/logo.png" alt="Gabriela Gaspar">
+
+        <p>Gabriela Gaspar Nail Design</p>
+        <span>Feito com carinho para suas unhas.</span>
+        <span>Todos os direitos reservados &copy; 2026</span>
+    </footer>
+
+
+    <!-- Arquivos JavaScript -->
+    <!-- Dados separados -->
+    <script src="dados.js"></script>
+
+    <!-- Funcionalidades do site -->
+    <script src="script.js"></script>
+
+</body>
+</html>
