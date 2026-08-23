@@ -26,7 +26,7 @@ const CONFIG = {
 
     // URL do Google Apps Script.
     // Depois de publicar o Apps Script, cole a URL aqui.
-    planilhaURL: "https://script.google.com/macros/s/AKfycbxmv9QGyYhWnJUwxkjpOVMY9sN-5nEDvSwgkkYGO8QjH3M4gclfLBpokhr57CXdh0EtAg/exec"
+    planilhaURL: "https://script.google.com/macros/s/AKfycbzomBqjjj3fiJegha5F_2Rus8wMCJPhvkU5q9zZErdl/dev"
 };
 
 
